@@ -1,0 +1,15 @@
+aditi
+madhur
+siya
+khushi
+vimal
+anil
+ajay
+vijay
+
+git status 
+
+stage 
+untill we commit the file to save in repository it is in staging 
+git add filename 
+git add --all 
