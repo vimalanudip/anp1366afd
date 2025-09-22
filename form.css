@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f2f5;
+  padding: 20px;
+}
+
+.links {
+  margin-bottom: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  font-size: 18px;
+  margin: 0 10px;
+  color: #007BFF;
+  cursor: pointer;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.form-box {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.form-box h2 {
+  text-align: center;
+  color: #333;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 10px;
+}
+
+.form-box input,
+.form-box select,
+.form-box button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #28a745;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #218838;
+}
+
+.close-btn {
+  background: red;
+  color: white;
+}
+
+.close-btn:hover {
+  background: darkred;
+}
+
+.hidden {
+  display: none;
+}

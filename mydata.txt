@@ -14,3 +14,7 @@ untill we commit the file to save in repository it is in staging
 git add filename 
 git add --all 
 git commit -m "first commit 1:40 pm 19-9"
+
+git log 
+
+we are adding new data to current repository
